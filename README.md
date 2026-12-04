@@ -1,6 +1,6 @@
 # Hamza Memon's Resume
 
-A single-page resume template for software developers. Built on LaTeX with pre-configured fonts and templates, it provides an easy setup for quick customization. The template features clearly documented sections with consistent formatting across education, experience, and projects.
+A single-page resume template for software developers. Built on LaTeX with pre-configured fonts and templates, it provides an easy setup for quick customization. The template features clearly documented sections with consistent formatting across experience, skills and education.
 
 ## Motivation
 
