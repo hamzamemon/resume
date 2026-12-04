@@ -42,7 +42,7 @@
     leftmargin=*,
     itemsep=3pt,
     parsep=0pt,
-    topsep=0pt,
+    topsep=5pt,
     partopsep=0pt,
     after=\vspace{2pt}
 }
@@ -107,11 +107,6 @@
     \begin{tabularx}{\textwidth}[t]{@{}Xr@{}}
         \textit{\small #1} & \textit{\small #2} \\
     \end{tabularx}
-}
-
-% Project title
-\NewDocumentCommand{\cvproject}{m}{
-    \textbf{#1}\par
 }
 
 % Skill label and text
